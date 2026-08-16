@@ -1,0 +1,10 @@
+# Build artifacts
+/gotyftp
+/dist/
+*.exe
+*.mkv
+
+# Go test and coverage output
+*.test
+*.out
+coverage.html
